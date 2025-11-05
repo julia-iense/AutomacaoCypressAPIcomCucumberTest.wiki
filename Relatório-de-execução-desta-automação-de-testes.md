@@ -1,5 +1,7 @@
 Explicação dos principais pontos da execução dos cenários de testes dessa automação:
 
+Link do swagger da API utilizada https://serverest.dev/#/
+
 Execução de todos os cenários via terminal.
 
 <img width="713" height="250" alt="image" src="https://github.com/user-attachments/assets/eef7a2a5-e017-4d33-aca3-61b05ae1bad6" />
@@ -57,6 +59,12 @@ O get por ID do usuário possui a seguinte estrutura, os dois primeiros steps ca
 O **DELETEusuarios.feature** demonstra a exclusão de usuário. Para a implementação desse cenário utilizei a mesma ideia do cenário anterior, que o cadastro é feito e depois o delete é aplicado.
 
 <img width="865" height="607" alt="image" src="https://github.com/user-attachments/assets/3b3434dd-b9d3-4b6f-963d-f1ca3de4c875" />
+
+O PUTusuarios.feature valida a alteração dos usuários. Eu criei os cenários de testes para a seguinte regras "Não é permitido cadastrar usuário com email já utilizado. Caso não seja encontrado usuário com o ID informado é realizado novo cadastro ao invés de alteração."
+
+<img width="862" height="624" alt="image" src="https://github.com/user-attachments/assets/c5881cf8-ff91-4294-ac0c-960e255fbb89" />
+
+
 
 
 
