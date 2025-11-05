@@ -60,11 +60,9 @@ O **DELETEusuarios.feature** demonstra a exclusão de usuário. Para a implement
 
 <img width="865" height="607" alt="image" src="https://github.com/user-attachments/assets/3b3434dd-b9d3-4b6f-963d-f1ca3de4c875" />
 
-O PUTusuarios.feature valida a alteração dos usuários. Eu criei os cenários de testes para a seguinte regras "Não é permitido cadastrar usuário com email já utilizado. Caso não seja encontrado usuário com o ID informado é realizado novo cadastro ao invés de alteração."
+O **PUTusuarios.feature** valida a alteração dos usuários. Eu criei os cenários de testes para a seguinte regras "Não é permitido cadastrar usuário com email já utilizado. Caso não seja encontrado usuário com o ID informado é realizado novo cadastro ao invés de alteração."
 
 <img width="862" height="624" alt="image" src="https://github.com/user-attachments/assets/c5881cf8-ff91-4294-ac0c-960e255fbb89" />
-
-
 
 
 
