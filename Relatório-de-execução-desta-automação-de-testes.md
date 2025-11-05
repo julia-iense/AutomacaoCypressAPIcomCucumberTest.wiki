@@ -36,8 +36,22 @@ Todos eles seguem o mesmo estilo de formato na automação. Como exemplo, o trec
 
 <img width="680" height="249" alt="image" src="https://github.com/user-attachments/assets/bdf55e73-72b5-4020-82ec-91bbc4ec364f" />
 
+O **GETusuarios** valida a listagem de usuarios cadastrados. Como pontos principais desses cenários destararia os seguintes:
 
-O 
+Validação dos filtros, a primeira imagem demonstra a execução do cenário e a segunda a estrutura do código 
+
+<img width="869" height="371" alt="image" src="https://github.com/user-attachments/assets/cb885378-b39f-47e0-a6c1-276373569f73" />
+
+Estrutura do código, a cada execução é passado um filtro novo para validação.
+
+<img width="916" height="199" alt="image" src="https://github.com/user-attachments/assets/3b8a5951-54dd-41b6-ab9f-701994f7415f" />
+
+Esse filtro é enviado para a rota e executado, conforme pode ser visto a seguir.
+
+<img width="1045" height="258" alt="image" src="https://github.com/user-attachments/assets/c2b37e1d-a2c7-4827-9f80-04db4136ed2b" />
+
+
+
 
 
 
