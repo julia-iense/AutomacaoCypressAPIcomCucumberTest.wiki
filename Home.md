@@ -15,15 +15,13 @@ Realiza o preenchimento do payload, passando os dados necessários para o cadast
 <img width="668" height="265" alt="image" src="https://github.com/user-attachments/assets/62343e84-88a3-47c0-960a-d52c4ee2692b" />
 
 * O step "eu envio uma requisição POST para o cadastro de usuários" 
-Efetua o envio da requisição e armazena o ID do usuário para utilização em outros cenários.Esse step utiliza a função CadastrarUsuarios, segunda imagem adiciona, eu separo os arquivos de requests em uma estrutura a parte do projeto, por questões de organização.
+Efetua o envio da requisição e armazena o ID do usuário e response gerado para utilização em outras validações. Esse step utiliza a função CadastrarUsuarios, esta função tem o cy.request, na segunda imagem adiciona é possivel ver a requisição. Eu separo os arquivos de requests em uma estrutura a parte do projeto, por questões de organização do projeto.
 <img width="899" height="329" alt="image" src="https://github.com/user-attachments/assets/d5f07038-aa43-45e3-a075-fec6e9772dd3" />
 
 <img width="937" height="279" alt="image" src="https://github.com/user-attachments/assets/dff502e4-c33b-4932-ae0f-6003b1bd4b56" />
 
-
-
 * O step "Then o status será "<Status>" e a mensagem reportada será "<Mensagem>"" 
-É um step generico desenvolvido para validar os retornos de sucesso verificando a mensagem retornada e o status code.
+É um step generico desenvolvido para validar os retornos apresentados do response verificando a mensagem retornada e o status code.
 
 
 
