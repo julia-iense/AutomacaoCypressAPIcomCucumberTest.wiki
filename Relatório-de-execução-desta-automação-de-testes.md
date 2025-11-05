@@ -50,6 +50,13 @@ Esse filtro é enviado para a rota e executado, conforme pode ser visto a seguir
 
 <img width="1045" height="258" alt="image" src="https://github.com/user-attachments/assets/c2b37e1d-a2c7-4827-9f80-04db4136ed2b" />
 
+O get por ID do usuário possui a seguinte estrutura, os dois primeiros steps cadastram o usuário e depois é aplicado o filtro. Eu optei por efetuar um novo cadastro a cada execução, pois os registros da aplicação utilizada são deletados todos os dias.
+
+<img width="859" height="535" alt="image" src="https://github.com/user-attachments/assets/e8e47e7f-15ba-4118-a142-02afdc3a4b7b" />
+
+O **DELETEusuarios.feature** demonstra a exclusão de usuário. Para a implementação desse cenário utilizei a mesma ideia do cenário anterior, que o cadastro é feito e depois o delete é aplicado.
+
+<img width="865" height="607" alt="image" src="https://github.com/user-attachments/assets/3b3434dd-b9d3-4b6f-963d-f1ca3de4c875" />
 
 
 
