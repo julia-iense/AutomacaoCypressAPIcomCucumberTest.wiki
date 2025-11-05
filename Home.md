@@ -1,4 +1,4 @@
-Explicação geral da execução dos cenários de Testes criados por essa automação:
+Explicação dos principais pontos da execução dos cenários de testes dessa automação:
 
 Execução de todos os cenários via terminal.
 
