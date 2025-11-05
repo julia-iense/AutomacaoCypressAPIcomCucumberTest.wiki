@@ -1,4 +1,4 @@
-Explicação dos principais pontos da execução dos cenários de testes dessa automação:
+Esta wiki traz os principais pontos da execução dos cenários de testes dessa automação. A aplicação utilizada possui muitos endpoints, e no presente momento não são contemplados por ela. Foquei principlamente na automação do cadastro de usuários, para demonstrar como são utilizados os métodos HTTP, explorando cenários positivos e negativos.
 
 Link do swagger da API utilizada https://serverest.dev/#/
 
