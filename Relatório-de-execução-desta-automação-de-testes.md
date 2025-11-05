@@ -37,7 +37,7 @@ Todos eles seguem o mesmo estilo de formato na automação. Como exemplo, o trec
 <img width="680" height="249" alt="image" src="https://github.com/user-attachments/assets/bdf55e73-72b5-4020-82ec-91bbc4ec364f" />
 
 
-
+O 
 
 
 
