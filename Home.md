@@ -5,16 +5,25 @@ Execução de todos os cenários via terminal.
 <img width="713" height="250" alt="image" src="https://github.com/user-attachments/assets/eef7a2a5-e017-4d33-aca3-61b05ae1bad6" />
 
 O **POSTusuarios.feature** contempla os cenário positivos e negativos mapeados para esse cadastro.
+
 O print a seguir se refere a execução do cénario de cadastro.
+
+<img width="880" height="424" alt="image" src="https://github.com/user-attachments/assets/d5d581f6-528a-4670-803a-f9aec98885d3" />
+
 * Step "Given que eu preencha todos os campos para o cadastro de usuários"
-Realiza o preenchimento do payload, passando os dados necessários para o cadastro, nessa 
+Realiza o preenchimento do payload, passando os dados necessários para o cadastro.Como ponto relevante desse cenário, destacaria o preenchimento do campo email que utiliza uma função para gerar uma string randômica, isso é necessário, pois não podemos ter o cadastro de emails iguais.
+<img width="668" height="265" alt="image" src="https://github.com/user-attachments/assets/62343e84-88a3-47c0-960a-d52c4ee2692b" />
 
 * O step "eu envio uma requisição POST para o cadastro de usuários" 
-Efetua o envio da requisição e armazena o ID do usuário para utilização em outros cenários.
+Efetua o envio da requisição e armazena o ID do usuário para utilização em outros cenários.Esse step utiliza a função CadastrarUsuarios, segunda imagem adiciona, eu separo os arquivos de requests em uma estrutura a parte do projeto, por questões de organização.
+<img width="899" height="329" alt="image" src="https://github.com/user-attachments/assets/d5f07038-aa43-45e3-a075-fec6e9772dd3" />
+
+<img width="937" height="279" alt="image" src="https://github.com/user-attachments/assets/dff502e4-c33b-4932-ae0f-6003b1bd4b56" />
+
+
 
 * O step "Then o status será "<Status>" e a mensagem reportada será "<Mensagem>"" 
 É um step generico desenvolvido para validar os retornos de sucesso verificando a mensagem retornada e o status code.
-<img width="880" height="424" alt="image" src="https://github.com/user-attachments/assets/d5d581f6-528a-4670-803a-f9aec98885d3" />
 
 
 
