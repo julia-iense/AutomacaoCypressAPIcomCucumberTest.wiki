@@ -27,7 +27,7 @@ Efetua o envio da requisição e armazena o ID do usuário e response gerado par
 Os testes a seguir preenchem o escopo de testes negativos.
 <img width="901" height="663" alt="image" src="https://github.com/user-attachments/assets/997764cd-3668-4a69-a1bd-02688606e398" />
 
-Todos eles seguem o mesmo estilo de formato na automação. Como exemplo, o trexo de código abaixo em que eu imputo o campo no payload e obtenho o retorno de erro tratado pela API.
+Todos eles seguem o mesmo estilo de formato na automação. Como exemplo, o trecho de código abaixo em que eu imputo o campo no payload e obtenho o retorno de erro tratado pela API.
 <img width="680" height="249" alt="image" src="https://github.com/user-attachments/assets/bdf55e73-72b5-4020-82ec-91bbc4ec364f" />
 
 
